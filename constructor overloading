@@ -1,0 +1,12 @@
+class Student {
+    String name; int age;
+    Student(){name="Unknown";age=0;}
+    Student(String n){name=n;age=0;}
+    Student(String n,int a){name=n;age=a;}
+    void show(){System.out.println(name+" "+age);}
+    public static void main(String[] a){
+        new Student().show();
+        new Student("Alice").show();
+        new Student("Bob",20).show();
+    }
+}
